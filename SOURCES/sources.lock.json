@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libXdmcp-1.1.5.tar.xz",
+      "gost12": "73cb653c481a8455f082b0efad08e583d7d8f1326411db473e61b7ae0e0fb6d3",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libXdmcp-1.1.5.tar.xz",
+      "remote_url": "http://www.x.org/pub/individual/lib/libXdmcp-1.1.5.tar.xz",
+      "sha256": "d8a5222828c3adab70adf69a5583f1d32eb5ece04304f7f8392b6a353aa2228c",
+      "size": 297596,
+      "token": "http://www.x.org/pub/individual/lib/libXdmcp-1.1.5.tar.xz",
+      "wanted": "libXdmcp-1.1.5.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libXdmcp",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.1.5-1",
+    "name": "libXdmcp",
+    "release": "1",
+    "version": "1.1.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libXdmcp.spec",
+    "gost12": "96d4e598f0fc43a3e97345ffaaebb3aba4bff39063903ad2216f405af34cfb81",
+    "preprocessed_sha256": "80bb402e356650e5f319b47ed77c1cc221a9d8fcec103b3d965a5b26134a66b8",
+    "sha256": "d0de79ac8f0ff0c8f477b7b2b5ebac5fb6f3965dbf23401eb488dd34aad68682"
+  }
+}

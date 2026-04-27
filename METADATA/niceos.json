@@ -1,0 +1,98 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libxdmcp:libxdmcp:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "proto"
+    ],
+    "Requires": [
+      "libXdmcp = 1.1.5-1",
+      "proto"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libXdmcp@1.1.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e4442f66bcc0a4b110386e86f02835eed489fa4bf7a6ce147d9a39152d781ca3",
+  "metadata_format": 2,
+  "package_dir": "libXdmcp",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libXdmcp.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libXdmcp-1.1.5.tar.xz",
+        "gost12": "73cb653c481a8455f082b0efad08e583d7d8f1326411db473e61b7ae0e0fb6d3",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libXdmcp-1.1.5.tar.xz",
+        "remote_url": "http://www.x.org/pub/individual/lib/libXdmcp-1.1.5.tar.xz",
+        "sha256": "d8a5222828c3adab70adf69a5583f1d32eb5ece04304f7f8392b6a353aa2228c",
+        "size": 297596,
+        "token": "http://www.x.org/pub/individual/lib/libXdmcp-1.1.5.tar.xz",
+        "wanted": "libXdmcp-1.1.5.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.1.5-1",
+    "gost12": "96d4e598f0fc43a3e97345ffaaebb3aba4bff39063903ad2216f405af34cfb81",
+    "license": "MIT",
+    "name_tag": "libXdmcp",
+    "preprocessed_sha256": "80bb402e356650e5f319b47ed77c1cc221a9d8fcec103b3d965a5b26134a66b8",
+    "release": "1",
+    "sha256": "d0de79ac8f0ff0c8f477b7b2b5ebac5fb6f3965dbf23401eb488dd34aad68682",
+    "summary": "Library for managing the X Display Manager Control Protocol",
+    "url": "http://www.x.org/",
+    "version": "1.1.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.x.org"
+    ]
+  }
+}

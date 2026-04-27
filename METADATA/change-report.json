@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libXdmcp",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.1.5-1",
+        "old": "1.1.5-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libXdmcp",
+        "old": "libXdmcp"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.1.5",
+        "old": "1.1.5"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libXdmcp-1.1.5.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "d0de79ac8f0ff0c8f477b7b2b5ebac5fb6f3965dbf23401eb488dd34aad68682",
+      "exists_in_core": true,
+      "new_sha256": "d0de79ac8f0ff0c8f477b7b2b5ebac5fb6f3965dbf23401eb488dd34aad68682",
+      "old_lock_sha256": "d0de79ac8f0ff0c8f477b7b2b5ebac5fb6f3965dbf23401eb488dd34aad68682"
+    },
+    "spec_file": "libXdmcp.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libXdmcp",
+  "run_id": "20260427T175349Z"
+}

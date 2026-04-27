@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libXdmcp",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXdmcp"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d0de79ac8f0ff0c8f477b7b2b5ebac5fb6f3965dbf23401eb488dd34aad68682"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e4442f66bcc0a4b110386e86f02835eed489fa4bf7a6ce147d9a39152d781ca3"
+        }
+      ],
+      "purl": "pkg:rpm/libXdmcp@1.1.5-1",
+      "type": "library",
+      "version": "1.1.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d8a5222828c3adab70adf69a5583f1d32eb5ece04304f7f8392b6a353aa2228c"
+        }
+      ],
+      "name": "libXdmcp-1.1.5.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.x.org/pub/individual/lib/libXdmcp-1.1.5.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libXdmcp-1.1.5.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libXdmcp",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXdmcp"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d0de79ac8f0ff0c8f477b7b2b5ebac5fb6f3965dbf23401eb488dd34aad68682"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e4442f66bcc0a4b110386e86f02835eed489fa4bf7a6ce147d9a39152d781ca3"
+        }
+      ],
+      "purl": "pkg:rpm/libXdmcp@1.1.5-1",
+      "type": "library",
+      "version": "1.1.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
